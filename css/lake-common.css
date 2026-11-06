@@ -33,7 +33,7 @@
 }
 
 /* 상단 메뉴: PC 화면(768px 이상)에서 마우스 올리면 드롭다운 표시
-   (clean01-01, clean06, room-detail, soi는 각 페이지 <style>에서 0.25s로 덮어씀) */
+   (implant, tmj, facility, osstem-implant 페이지는 각 페이지 <style>에서 0.25s로 덮어씀) */
 @media (min-width: 768px) {
   .navbar-nav>li.dropdown:hover>.dropdown-menu {
     display: block;
