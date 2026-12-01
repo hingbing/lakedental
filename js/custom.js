@@ -91,23 +91,6 @@
 })(jQuery);
 
 $(document).ready(function () {
-  var today = new Date();
-  var monthKey =
-    today.getFullYear() + "-" + ("0" + (today.getMonth() + 1)).slice(-2);
-  var popupImages = {
-    "2026-10": "images/popup_event_202610.jpg",
-    "2026-11": "images/popup_event_202611.jpg",
-    "2026-12": "images/popup_event_202612.jpg",
-  };
-  var $popupImage = $("#mainPopup .modal-body img");
-  var defaultPopup = $popupImage.attr("data-default-src") || "images/popup_event.jpg";
-
-  // 이번 달 팝업 이미지 1장만 내려받음 (예전엔 기본 팝업 + 이번 달 팝업 2장을 받았음)
-  $popupImage.one("error", function () {
-    $(this).attr("src", defaultPopup);
-  });
-  $popupImage.attr("src", popupImages[monthKey] || defaultPopup);
-
   // 메인 팝업 (index.html에만 있음). "오늘 하루 보지 않기" = 체크 후 닫으면 오늘 자정(로컬 시간)까지 안 뜸
   var $popup = $("#mainPopup");
   if (!$popup.length) return;
